@@ -294,10 +294,29 @@ header h1 span { color: #c52d48; font-family: "Caveat", cursive; font-size: 1.12
   background: #280d11;
   box-shadow: 0 14px 34px rgba(54,10,16,.35);
 }
-.page.tile-note { grid-template-columns: 58% 42%; padding: 50px; }
+.page.tile-note {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  overflow-y: auto;
+  padding: 40px 50px;
+  background: #fffaf3;
+  color: #79444b;
+  scrollbar-color: #bd6572 #f5e3df;
+}
+.page.tile-note .small-letter { flex: 0 0 auto; width: min(700px, 100%); padding: 4px 12px; }
 .page.tile-note .small-letter h2 { font-size: 42px; }
 .page.tile-note .small-letter p { font-size: 28px; }
-.page.tile-note img { height: 78%; align-self: center; }
+.page.tile-note img {
+  display: block;
+  flex: 0 0 auto;
+  width: min(520px, 88%);
+  height: 82vh;
+  max-height: none;
+  align-self: center;
+  object-fit: contain;
+}
 .page.tile-cover p { left: 55px; bottom: 45px; font-size: 48px; }
 
 .page-controls {
@@ -344,8 +363,11 @@ header h1 span { color: #c52d48; font-family: "Caveat", cursive; font-size: 1.12
   .slide-five-photos { gap: 12px; }
   .slide-five-photos img { width: 48%; border-width: 5px; border-bottom-width: 18px; }
   .slide-five-message { max-height: 210px; padding: 12px 14px; font-size: 13px; line-height: 1.45; }
-  .page.tile-note { padding: 24px; }
+  .page.tile-note { gap: 12px; padding: 24px 18px; }
+  .page.tile-note .small-letter { width: 100%; padding: 4px; }
+  .page.tile-note .small-letter h2 { font-size: 32px; }
   .page.tile-note .small-letter p { font-size: 21px; }
+  .page.tile-note img { width: min(100%, 360px); height: 82vh; }
   .song-video { width: 100%; border-width: 5px; }
   .sound-button { right: 14px; top: 14px; }
 }
