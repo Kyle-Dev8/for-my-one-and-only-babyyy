@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ef9baa" />
+    <title>For Savii</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="youtubePlayer" aria-hidden="true"></div>
+    <button class="sound-button" id="soundButton" type="button" aria-label="Play background music">
+      <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+
+    <main class="pages" id="pages">
+      <section class="page tile-hearts" data-page="1" aria-label="Page 1">
+        <header><p>TEMPLATE</p><h1><span>Love</span> Website</h1></header>
+        <span class="page-caption">Happy moments by your side</span>
+        <div class="hearts" aria-hidden="true">♡ &nbsp; ♡ &nbsp; ♡ &nbsp; ♡ &nbsp; ♡</div>
+      </section>
+
+      <section class="page tile-letter" data-page="2" aria-label="Page 2">
+        <div class="ribbon"></div>
+        <div class="letter-paper">
+          <strong>For my favorite person</strong>
+          <p>Every little moment feels warmer with you. Your smile, your kindness, and your beautiful heart make ordinary days unforgettable.</p>
+        </div>
+      </section>
+
+      <section class="page tile-memory" data-page="3" aria-label="Page 3">
+        <h2>A little memory of you ♡</h2>
+        <video class="memory-video" id="memoryVideo" controls playsinline preload="metadata" poster="photos/memory-3.jpg">
+          <source src="photos/savii-memory.mp4" type="video/mp4" />
+          Your browser does not support video playback.
+        </video>
+        <div class="video-picker" aria-label="Choose a video">
+          <button type="button" data-video="photos/savii-memory.mp4" aria-pressed="true">Video 1</button>
+          <button type="button" data-video="photos/savii-memory-2.mp4" aria-pressed="false">Video 2</button>
+          <button type="button" data-video="photos/savii-memory-3.mp4" aria-pressed="false">Video 3</button>
+        </div>
+      </section>
+
+      <section class="page tile-reasons" data-page="4" aria-label="Page 4">
+        <h2>A message for you ♡</h2>
+        <img class="message-photo" src="photos/childhood-photo.jfif" alt="A childhood photo of the two of you" />
+        <div class="love-message">
+          <p>Helloooooo po mahal</p>
+          <p>I know I don't have the perfect words, but I hope you always know how deeply you are loved. Thank you for choosing me, for staying by my side, and for loving me even on the days when I'm not at my best. You are one of God's greatest blessings in my life, and I never want to take your love for granted. Every time I pray, I thank Him for giving me someone with such a beautiful heart. Your smile brings peace to my soul, your voice comforts my heart, and your love reminds me that God truly gives good gifts to those who trust Him. No matter what challenges come our way, I promise to keep choosing you, praying for you, and loving you with a sincere heart. If one day you ever feel tired, afraid, or unworthy, remember this: you will never face life's battles alone. I will be here, holding your hand, and together we will keep trusting God's perfect plan for us. I pray that He protects your heart, strengthens your faith, and fills your life with joy that never fades. I love you not only for who you are today, but also for the wonderful woman God is shaping you to become. You are my answered prayer, my greatest blessing, and if I could ask God for one thing every day, it would be for Him to keep you safe, happy, and close to Him. I love you more than words can ever express. Always and forever. Iloveyouuuu soo much mahal koo!!🥹😘</p>
+        </div>
+      </section>
+
+      <section class="page tile-polaroids" data-page="5" aria-label="Page 5">
+        <h2>Little moments with you ♡</h2>
+        <div class="slide-five-photos">
+          <img src="photos/memory-6.jfif" alt="A sweet moment together" />
+          <img src="photos/memory-7.jfif" alt="A playful moment together" />
+        </div>
+        <div class="slide-five-message">
+          <p>Being away from you is very hard. Every minute of the day, I miss you. I always long to hug you tight, to kiss you, to cuddle you, and to just chill and enjoy your presence. I always count the days till the day I can see you again. I sometimes find myself lose control of my emotions whenever I think of you. Pero kaya to, because, in the thought of missing you, I always look forward to the day when I can finally do anything with you. Kaya kapit lang mahal ko ha see you soon, my babyy!!🫶🏻😘</p>
+        </div>
+      </section>
+
+      <section class="page tile-song" data-page="6" aria-label="Page 6">
+        <h2>Song for you</h2>
+        <iframe
+          class="song-video"
+          src="https://www.youtube-nocookie.com/embed/-s__zKq7YzU"
+          title="Song for you"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </section>
+
+      <section class="page tile-note" data-page="7" aria-label="Page 7">
+        <div class="small-letter">
+          <h2>To my dear</h2>
+          <p>Thank you for being you. I’m so lucky to have you in my life.</p>
+        </div>
+        <img src="photos/memory-1.jpg" alt="A favorite memory" />
+      </section>
+
+      <section class="page tile-cover" data-page="8" aria-label="Page 8">
+        <img src="photos/memory-2.jpg" alt="Savii" />
+        <p>Happy with you,<br />always.</p>
+      </section>
+    </main>
+
+    <nav class="page-controls" aria-label="Scrapbook pages">
+      <button id="prevPage" type="button" aria-label="Previous page">‹</button>
+      <span id="pageCounter">1 / 8</span>
+      <button id="nextPage" type="button" aria-label="Next page">›</button>
+    </nav>
+
+    <script src="script.js"></script>
+  </body>
+</html>
